@@ -1,1 +1,1 @@
-Welcome to the openaire-cz-harvest wiki!
+CZ-related records harvested using OpenAire API and processed by two pipelines: Claude and ChatGPT (all code by those two LLMs).
